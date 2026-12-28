@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <meta name="theme-color" content="#121212">
-<title>Динамик — Задания</title>
+<title>Задания</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -42,7 +42,7 @@
     transition: filter 0.3s;
   }
   .speaker-wrap.active svg {
-    animation: rgbPulse 1.6s linear infinite;
+    animation: rgbPulse 0.6s linear infinite;
   }
   .speaker-wrap.inactive svg {
     filter: grayscale(1) brightness(0.55);
@@ -155,7 +155,7 @@
 
 <script>
 /* ============================================================
-   НАСТРОЙКИ — меняйте здесь
+   НАСТРОЙКИ 
    ============================================================ */
 
 // Имя файла со списком заданий (лежит рядом с index.html)
@@ -167,20 +167,20 @@ const TASKS_FILE = 'tasks.txt';
 const SOUND_FILES = ['sound.mp3', 'sound.ogg'];
 
 // Громкость звука (0.0 — тихо, 1.0 — громко)
-const SOUND_VOLUME = 0.5;
+const SOUND_VOLUME = 0.8;
 
 // Запасной список заданий — используется, если tasks.txt не загрузился
 // (например, страница открыта как file:// без сервера).
 const FALLBACK_TASKS = [
-  "Сделать зарядку",
-  "Прочитать 10 страниц",
-  "Выпить стакан воды",
-  "Написать отчёт",
-  "Позвонить маме"
+  "Запасной список 1",
+  "Запасной список 2",
+  "Запасной список 3",
+  "Запасной список 4",
+  "Запасной список 5"
 ];
 
 /* ============================================================
-   Дальше — код. Менять не нужно, если не уверены.
+   Дальше — код. Менять не нужно, если не уверен.
    ============================================================ */
 
 const tasksEl   = document.getElementById('tasks');
